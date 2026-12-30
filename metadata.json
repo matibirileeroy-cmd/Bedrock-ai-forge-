@@ -1,0 +1,6 @@
+{
+  "name": "Bedrock AI Forge",
+  "description": "Universal AI 3D Minecraft Bedrock mod creator and 24/7 server world builder with interactive 3D preview, .mcaddon export, OP manager, and server deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

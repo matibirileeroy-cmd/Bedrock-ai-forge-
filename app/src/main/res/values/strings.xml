@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Bedrock AI Forge</string>
+    <string name="tab_mod_creator">Mod Creator</string>
+    <string name="tab_server_world">24/7 Server World</string>
+    <string name="mod_greeting">What mod, vehicle, dinosaur, crop, or item do you want to create and add to your server world today? Describe it, or upload your 3D models, textures, or images!</string>
+    <string name="server_greeting">What kind of 100-player 24/7 server world do you want to build? Tell me the biomes, spawn buildings, cities, arenas, or rules you want inside the server!</string>
+    <string name="style_blocky">Blocky Vanilla Style</string>
+    <string name="style_smooth">Smooth &amp; Realistic With Animations</string>
+    <string name="action_export_mcaddon">Export to Minecraft (.mcaddon)</string>
+    <string name="action_deploy_server">Add &amp; Deploy to 24/7 Server World</string>
+    <string name="action_copy_ip">Copy IP &amp; Port</string>
+    <string name="action_join_minecraft">Join in Minecraft</string>
+    <string name="notif_channel_deploy">Server Deployments</string>
+    <string name="notif_channel_deploy_desc">Alerts when mods or worlds go live on your 24/7 Bedrock server</string>
+    <string name="cd_ai_avatar">Bedrock AI assistant avatar</string>
+    <string name="cd_server_banner">24/7 server world banner</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_vault">Open saved mods vault</string>
+    <string name="cd_attach_model">Attach 3D model file</string>
+    <string name="cd_attach_image">Attach texture or photo</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_delete">Delete</string>
+</resources>
